@@ -3975,7 +3975,7 @@ body.v83-premium [data-package-panel] .v15-card li::first-letter{
 }
 
 /* V89 — Ücretsiz Deneme doğrudan WhatsApp */
-.trial-modal{display:none!important;}
+.trial-modal:not(.is-open){display:none!important;}
 
 
 /* V90 — Ücretsiz Deneme: aktif WhatsApp + gold görünüm */
